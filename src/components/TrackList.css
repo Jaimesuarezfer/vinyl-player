@@ -1,0 +1,158 @@
+.tracklist {
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tracklist-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 500;
+  color: var(--gray-400);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+.drop-zone {
+  border: 0.5px dashed var(--gray-200);
+  border-radius: 2px;
+  padding: 48px 16px;
+  text-align: center;
+  color: var(--gray-400);
+  cursor: pointer;
+  transition: all 0.4s var(--ease-out-expo);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.drop-zone:hover,
+.drop-zone.drag-over {
+  border-color: var(--black);
+  background: var(--gray-100);
+  color: var(--gray-600);
+}
+
+.drop-icon {
+  color: var(--gray-200);
+  transition: color 0.3s ease;
+}
+
+.drop-zone:hover .drop-icon {
+  color: var(--gray-400);
+}
+
+.drop-zone p {
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 300;
+}
+
+.drop-hint {
+  font-size: 0.68rem !important;
+  color: var(--gray-400);
+}
+
+.track-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-height: 320px;
+  overflow-y: auto;
+  border-radius: 0;
+  transition: background 0.3s ease;
+}
+
+.track-items.drag-over {
+  background: var(--gray-100);
+}
+
+.track-items::-webkit-scrollbar {
+  width: 2px;
+}
+
+.track-items::-webkit-scrollbar-thumb {
+  background: var(--gray-200);
+  border-radius: 0;
+}
+
+.track-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  background: transparent;
+  border: none;
+  border-bottom: 0.5px solid var(--gray-200);
+  border-radius: 0;
+  color: var(--gray-600);
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 300;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.3s ease;
+  width: 100%;
+  letter-spacing: -0.005em;
+}
+
+.track-item:last-child {
+  border-bottom: none;
+}
+
+.track-item:hover {
+  background: var(--gray-100);
+  color: var(--black);
+}
+
+.track-item.active {
+  background: transparent;
+  color: var(--black);
+  font-weight: 400;
+}
+
+.track-number {
+  font-size: 0.68rem;
+  font-weight: 400;
+  color: var(--gray-400);
+  min-width: 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+.track-item.active .track-number {
+  color: var(--black);
+}
+
+.track-name {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.now-playing {
+  color: var(--black);
+  font-size: 12px;
+}
+
+.add-btn {
+  background: transparent;
+  border: 0.5px dashed var(--gray-200);
+  border-radius: 2px;
+  color: var(--gray-400);
+  padding: 10px;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  transition: all 0.3s ease;
+}
+
+.add-btn:hover {
+  border-color: var(--black);
+  color: var(--black);
+}
